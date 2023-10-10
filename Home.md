@@ -1,1 +1,3 @@
-Welcome to the configmate-gui wiki!
+Welcome to the ConfigMate-GUI Documentation!
+
+The purpose of this wiki is to document the implementation details of the VS Code extension counterpart to ConfigMate. With this goal in mind, this wiki will not cover [details on the implementation of ConfigMate itself](https://github.com/ConfigMate/configmate/wiki). Instead, the aim is to provide additional details not covered elsewhere, with a particular focus on the relevant subset of the VS Code API and the integration of ConfigMate into VS Code.
