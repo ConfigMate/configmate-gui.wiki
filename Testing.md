@@ -78,7 +78,7 @@ Here is a sample `launch.json` debugger configuration:
 }
 ```
 
-## Known Issues
+### Known Issues
 
 - Running integration tests via the CLI while using VS Code stable release will throw an error. If this happens, you can use VS Code Insider or run via debug panel.
 - When debugging extensions, VS Code uses the globally installed instance of VS Code and will load all installed extensions. If this causes problems, you can add `--disable-extensions` configuration to the `launch.json`. Extensions can be individually installed in the test-electron setup to install before tests run, if necessary.
@@ -102,3 +102,47 @@ Here is a sample `launch.json` debugger configuration:
   ]
 }
 ```
+
+## Test Cases
+
+× - fail
+√ - pass  
+? - unimplemented
+  
+> ConfigFile Tests
+    Should retrieve config files on rulebook selection [BROWSE]  √ 
+    Should retrieve the correct config file on rulebook selection [BROWSE]  √ 
+    Should open config file on click [READ] √ 
+    Should only accept .json [EDIT] [FILENAME] ×
+    Should refresh configFiles view [EDIT] [FILENAME] ×
+    Should update rulebook containing the previous filename [EDIT] [FILENAME] ×
+    Should update a config file on save [EDIT] [CONTENT]  √ 
+    Should create a new config file [ADD] √ 
+    Should only accept .json [ADD] √ 
+    Should refresh configFiles view [ADD] ×
+    Should delete a config file [DELETE] √ 
+    Should refresh configFiles view [DELETE] ×
+    Should remove config file from rulebook containing its filepath [DELETE] √ 
+
+
+> Rulebook Tests
+    Should retrieve rulebook files [BROWSE] √ 
+    Should show only .rulebook.json files [BROWSE] √ 
+    Should parse rulebook for display data [BROWSE] √ 
+    Should open rulebook on click [READ] √ 
+    Should write to a rulebook [EDIT] √ 
+    Should verify file extension [EDIT] [FILENAME]  √ 
+    Should verify file contents [EDIT] [CONTENTS] √ 
+    Should add a config file to a rulebook [EDIT] √ 
+    Should remove a config file from rulebooks [EDIT] √ 
+    Should create a new rulebook √ 
+    Should write Rulebook template to new file [ADD] √ 
+    Should delete a rulebook [DELETE] √ 
+    Should refresh the rulebook and configFiles views [DELETE]  √ 
+
+> ConfigMate Tests
+    Should be able to access configMate at localhost:8080/api √ 
+    Should send request in correct format √ 
+    Should receive response in correct format √ 
+    Should handle a failed connection gracefully ?
+    Should handle a bad response gracefully ?
