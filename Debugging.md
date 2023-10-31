@@ -1,0 +1,3 @@
+## [Output Channel](https://code.visualstudio.com/api/extension-capabilities/common-capabilities#output-channel)
+
+The Output Panel displays a collection of [`OutputChannel`](https://code.visualstudio.com/api/references/vscode-api#OutputChannel), which are great for logging purpose. You can easily take advantage of it with the [`window.createOutputChannel`](https://code.visualstudio.com/api/references/vscode-api#window.createOutputChannel) API
