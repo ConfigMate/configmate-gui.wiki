@@ -1,0 +1,23 @@
+**Possible Features**
+
+- Add support for a rulebook-specific language:
+	- Declarative Language Features
+		- Syntax highlighting
+		- Bracket matching
+		- Bracket autoclosing
+		- Bracket autosurrounding
+		- Comment toggling
+		- Auto indentation
+		- Folding (by markers)
+	- Programmatic Language Features
+		- Semantic highlighting
+		- Outline for an initial file
+		- Auto-completion proposals using context-aware IntelliSense
+		- Symbol definitions that provide:
+			- Hover information
+			- Description
+			- Type
+			- Sample usage
+- Enhance diagnostic feedback:
+	- Suggest Code Actions on error or warning
+	- CodeLens actionable, contextual information displayed interspersed with source code
